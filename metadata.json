@@ -1,0 +1,6 @@
+{
+  "name": "ISCA",
+  "description": "Um provocador criativo editorial que conecta briefings com seu acervo pessoal de referências para gerar provocações profundas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

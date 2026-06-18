@@ -1,0 +1,59 @@
+@import "tailwindcss";
+
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&display=swap');
+
+@theme {
+  --font-serif: "Playfair Display", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", "Inter", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+  
+  --color-earth-dark: #0c0c0b;
+  --color-earth-card: #151513;
+  --color-earth-terracotta: #7a3e26;
+  --color-earth-terracotta-hover: #914e32;
+  --color-earth-moss: #374232;
+  --color-earth-moss-light: #52614b;
+  --color-earth-cream: #f5f0e6;
+  --color-earth-cream-muted: #aba495;
+  --color-earth-gray: #21211e;
+  --color-earth-border: #292925;
+}
+
+/* Base resets & custom smooth scrollbars */
+html, body, #root {
+  background-color: var(--color-earth-dark);
+  color: var(--color-earth-cream);
+  font-family: var(--font-sans);
+  min-height: 100vh;
+}
+
+/* Elegant scrollbar for a seamless dark-editorial layout */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: var(--color-earth-dark);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-earth-gray);
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-earth-moss);
+}
+
+/* Elegant visual transitions for screens */
+.fade-in-slide {
+  animation: fadeInSlideAction 0.6s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@keyframes fadeInSlideAction {
+  0% {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
